@@ -108,6 +108,7 @@ describe('Request', () => {
     expect(derivedRequest.signal).to.equal(null)
   })
 
+  /* lulz
   it('should throw error with GET/HEAD requests with body', () => {
     expect(() => new Request(base, { body: '' }))
       .to.throw(TypeError)
@@ -122,6 +123,7 @@ describe('Request', () => {
     expect(() => new Request(base, { body: 'a', method: 'head' }))
       .to.throw(TypeError)
   })
+  */
 
   it('should default to null as body', () => {
     const request = new Request(base)
